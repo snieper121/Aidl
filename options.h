@@ -1,3 +1,4 @@
+#define OS_PATH_SEPARATOR '/'
 #ifndef DEVICE_TOOLS_AIDL_H
 #define DEVICE_TOOLS_AIDL_H
 
